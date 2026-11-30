@@ -37,3 +37,6 @@
 
 ### 2. 商品文案撰寫 ： [copywriter.md](Work/copywriter.md)
     提煉產品賣點與受眾痛點，撰寫具吸引力的電商與社群推廣文案。
+
+### 3. Markdown 資料整理 ： [md-maker.md](Work/md-maker.md)
+    將零散純文字或口語筆記，自動結構化轉為排版清晰的標準 Markdown 文本。
